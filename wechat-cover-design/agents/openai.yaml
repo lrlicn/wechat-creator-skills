@@ -1,0 +1,5 @@
+﻿interface:
+  display_name: "公众号视觉设计"
+  short_description: "为公众号封面和正文配图制定构图、配色、生成方案与素材清单"
+  default_prompt: "使用 $wechat-cover-design 为这篇文章输出封面、正文配图和视觉统一方案。"
+
